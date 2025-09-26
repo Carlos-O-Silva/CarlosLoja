@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Mercado Livre</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #fff;
+    }
+    .header {
+      background-color: #fff159;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+    }
+    .login-box {
+      max-width: 400px;
+      margin: 50px auto;
+      padding: 30px;
+      border: 1px solid #e6e6e6;
+      border-radius: 10px;
+      background: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .btn-google {
+      border: 1px solid #dcdcdc;
+      background: #fff;
+      color: #000;
+    }
+    .footer {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 14px;
+      color: #666;
+    }
+    .footer a {
+      color: #3483fa;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <div class="header">
+    <img src="https://http2.mlstatic.com/frontend-assets/ml-web-navigation/ui-navigation/6.7.2/mercadolibre/logo__small.png" alt="Mercado Livre">
+  </div>
+
+  <!-- Login Box -->
+  <div class="login-box">
+    <h4 class="mb-4 text-center">Digite seu e-mail ou telefone<br>para iniciar sessão</h4>
+    <form>
+      <div class="mb-3">
+        <input type="text" class="form-control" placeholder="E-mail ou telefone">
+      </div>
+      <button type="submit" class="btn btn-primary w-100 mb-3">Continuar</button>
+      <div class="text-center mb-3">
+        <a href="#" class="text-primary">Criar conta</a>
+      </div>
+      <div class="d-flex align-items-center mb-3">
+        <hr class="flex-grow-1">
+        <span class="px-2 text-muted">ou</span>
+        <hr class="flex-grow-1">
+      </div>
+      <button type="button" class="btn btn-google w-100">
+        <img src="https://developers.google.com/identity/images/g-logo.png" width="20" class="me-2"> Fazer login com o Google
+      </button>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <a href="#">Tenho um problema de segurança</a> • 
+    <a href="#">Preciso de ajuda</a>
+    <br><br>
+    <small>Como cuidamos da sua privacidade - Copyright © 1999-2025 Ebazar.com.br LTDA.</small>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
